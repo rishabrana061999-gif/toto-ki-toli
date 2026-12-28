@@ -68,3 +68,11 @@ dholak | 10
 tabla loop | 10
 bhangra | 12 | music
 indian drums | 10
+
+# Part 12
+wolf howl | 6
+wolves howling | 8
+wolf growl | 4
+people laughing | 5
+group laughter | 5
+steam hiss | 4
