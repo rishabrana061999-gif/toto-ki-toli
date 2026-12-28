@@ -8,18 +8,19 @@ sneeze
 crowd laugh
 plate break
 footsteps running
+running footsteps | 3
 whistle blow
 train horn
 
 # Part 9: Dadi vs Tendua
-leopard growl | 4
+big cat growl | 4
 tiger roar | 4
 woman scream | 4
 crickets at night | 8
 wind howling | 8
 heartbeat | 4
 car engine start | 4
-tire puncture air hiss | 3
+air leak hiss | 3
 animal running through leaves | 3
 glass crack
 cat meow angry

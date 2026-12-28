@@ -221,7 +221,7 @@ def main():
             doubt.append(name)
         with open(credits_path, "w", encoding="utf-8") as f:
             json.dump(credits, f, ensure_ascii=False, indent=2)
-        time.sleep(1)
+        time.sleep(3)
 
     with open(credits_path, "w", encoding="utf-8") as f:
         json.dump(credits, f, ensure_ascii=False, indent=2)
@@ -229,7 +229,8 @@ def main():
         print("Shak hai, sunkar dekho:", ", ".join(doubt))
     if failed:
         print("Nahi mile:", ", ".join(failed))
-    return 1 if failed else 0
+    # kuch na milna galti nahi; sab fail ho to hi laal nishaan
+    return 1 if items and len(failed) == len(items) else 0
 
 
 if __name__ == "__main__":
