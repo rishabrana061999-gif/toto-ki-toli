@@ -468,5 +468,41 @@
     "foreign_landing_url": "https://freesound.org/people/geoneo0/sounds/193818",
     "source": "freesound",
     "earshot_z": 7.41
+  },
+  "dhol": {
+    "title": "LL-Q1860 (eng)-Sumxr-dhol",
+    "creator": "Speaker: Sumxr Recorder: Sumxr",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=168453318",
+    "source": "wikimedia_audio",
+    "earshot_z": 0.82
+  },
+  "dholak": {
+    "title": "DHOLAK (TREBLE SKIN)",
+    "creator": "curesforbrokenhearts",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/curesforbrokenhearts/sounds/536871",
+    "source": "freesound",
+    "earshot_z": 0.64
+  },
+  "tabla_loop": {
+    "title": "tabla_loop_4bars_90bpm.wav",
+    "creator": "lezaarth",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/lezaarth/sounds/242591",
+    "source": "freesound",
+    "earshot_z": 6.86
+  },
+  "indian_drums": {
+    "title": "Indian Percussion Loop 121 bpm",
+    "creator": "stevysound",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/stevysound/sounds/429539",
+    "source": "freesound",
+    "earshot_z": 4.91
   }
 }
