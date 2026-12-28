@@ -55,3 +55,11 @@ floor creak | 3
 thunder | 4
 knocking door | 3
 horror sting | 4
+
+# Horror suspense: gehri goonj aur dhamaka
+low drone | 20
+dark ambience | 20
+deep boom | 5
+sub bass hit | 4
+cinematic impact | 4
+creepy whisper | 5
