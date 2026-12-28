@@ -504,5 +504,59 @@
     "foreign_landing_url": "https://freesound.org/people/stevysound/sounds/429539",
     "source": "freesound",
     "earshot_z": 4.91
+  },
+  "wolf_howl": {
+    "title": "Distant howling pupper",
+    "creator": "sandboks",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/sandboks/sounds/503516",
+    "source": "freesound",
+    "earshot_z": 8.75
+  },
+  "wolves_howling": {
+    "title": "wolves.wav",
+    "creator": "Paresh",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Paresh/sounds/158780",
+    "source": "freesound",
+    "earshot_z": 6.67
+  },
+  "wolf_growl": {
+    "title": "Growling creature deeper",
+    "creator": "AlixTwix6",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/AlixTwix6/sounds/824908",
+    "source": "freesound",
+    "earshot_z": 6.56
+  },
+  "people_laughing": {
+    "title": "Small Crowd Laughing",
+    "creator": "snakebarney",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/snakebarney/sounds/138112",
+    "source": "freesound",
+    "earshot_z": 5.41
+  },
+  "group_laughter": {
+    "title": "LongStockLaughter2.wav",
+    "creator": "ehohnke",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/ehohnke/sounds/242237",
+    "source": "freesound",
+    "earshot_z": 5.2
+  },
+  "steam_hiss": {
+    "title": "Steam,Hiss,Air,Hydraulic.wav",
+    "creator": "jaimage",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/jaimage/sounds/269667",
+    "source": "freesound",
+    "earshot_z": 5.02
   }
 }
