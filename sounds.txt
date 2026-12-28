@@ -45,3 +45,13 @@ cat purr | 5
 eating crunch | 3
 leopard growl | 4
 dhol beat | 10 | music
+
+# Part 11: Kamra Number 9
+door creak | 5
+reception bell | 2
+clock ticking | 8
+footsteps wood | 5
+floor creak | 3
+thunder | 4
+knocking door | 3
+horror sting | 4
