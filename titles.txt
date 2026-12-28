@@ -16,3 +16,5 @@ TOTO | KI TOLI! # yellow,red
 KAMRA | NUMBER 9 # white,red
 PEECHE | KAUN HAI?! # white,red
 MAT | KHOLNA! # yellow,red
+BHOOT | GINO! # white,red
+PAANCHVA | KAUN?! # yellow,red
