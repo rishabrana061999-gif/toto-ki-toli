@@ -45,7 +45,7 @@ def get(url, limit=30_000_000):
             time.sleep(5 * 2 ** attempt)
 
 
-def search(query):
+def search(query, max_ms=60_000):
     params = urllib.parse.urlencode(
         {"q": query, "license": "cc0,pdm", "page_size": 20})
     results = json.loads(get(API + "?" + params)).get("results", [])
@@ -53,31 +53,47 @@ def search(query):
 
     def rank(r):
         title = (r.get("title") or "").lower()
+        if max_ms > 60_000:   # music: chhota hona fayda nahi, API ka kram rakho
+            return -sum(w in title for w in words)
         # title me shabd mile to pehle; phir chhota clip pehle (duration ms me)
         return (-sum(w in title for w in words), r.get("duration") or 10**9)
 
     ok = [r for r in results
           if r.get("license") in FREE
           and str(r.get("url", "")).startswith("https://")
-          and (r.get("duration") or 0) <= 60_000]
+          and (12_000 if max_ms > 60_000 else 0) <= (r.get("duration") or 0) <= max_ms]
     return sorted(ok, key=rank)
 
 
-def make_clip(src, out, max_sec):
+def loud_part(src, sec):
+    """Lambi music file ka sabse josh wala hissa: kahan se shuru karein (second)."""
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", src, "-vn", "-ac", "1", "-ar", "4000",
+                          "-f", "s16le", "-"], check=True, capture_output=True).stdout
+    import array
+    a = array.array("h")
+    a.frombytes(raw[:len(raw) // 2 * 2])
+    e = [sum(x * x for x in a[i:i + 4000:8]) for i in range(0, len(a), 4000)]
+    n = max(1, int(sec))
+    if len(e) <= n:
+        return 0
+    return max(range(len(e) - n), key=lambda i: sum(e[i:i + n]))
+
+
+def make_clip(src, out, max_sec, start=0):
     """Shuru ki khamoshi hatao, chhota karo, sabse oonchi awaaz -3 dB par lao, end fade.
 
     loudnorm chhoti clip par theek nahi chalta (3 second ka buffer), isliye peak se volume barabar hota hai.
     """
     fade = min(0.15, max_sec / 4)
     af = ("silenceremove=start_periods=1:start_threshold=-45dB,"
-          f"atrim=0:{max_sec},areverse,afade=t=in:d={fade},areverse")
-    probe = subprocess.run(["ffmpeg", "-nostdin", "-i", src, "-vn", "-af", af + ",volumedetect",
+          f"atrim=0:{max_sec},asetpts=PTS-STARTPTS,areverse,afade=t=in:d={fade},areverse")
+    probe = subprocess.run(["ffmpeg", "-nostdin", "-ss", str(start), "-i", src, "-vn", "-af", af + ",volumedetect",
                             "-f", "null", "-"], check=True, capture_output=True, text=True)
     m = re.search(r"max_volume: (-?[\d.]+) dB", probe.stderr)
     if not m:
         raise ValueError("clip khaali nikli")
     gain = min(40.0, -3.0 - float(m.group(1)))
-    subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", src, "-vn", "-af", f"{af},volume={gain}dB",
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-ss", str(start), "-i", src, "-vn", "-af", f"{af},volume={gain}dB",
                     "-ar", "48000", "-ac", "2", out], check=True)
     if os.path.getsize(out) < 10_000:   # ~0.05 sec se kam = khaali clip
         raise ValueError("clip khaali nikli")
@@ -126,15 +142,15 @@ def build(query, out, max_sec):
             os.unlink(raw)
 
 
-def collect(query, folder, max_sec, tries):
+def collect(query, folder, max_sec, tries, music=False):
     """[(z, path, info)] Openverse ki candidates."""
     out = []
-    for i, r in enumerate(search(query)[:tries]):
+    for i, r in enumerate(search(query, 600_000 if music else 60_000)[:tries]):
         raw, clip = os.path.join(folder, f"{i}.raw"), os.path.join(folder, f"{i}.wav")
         try:
             with open(raw, "wb") as f:
                 f.write(get(r["url"]))
-            make_clip(raw, clip, max_sec)
+            make_clip(raw, clip, max_sec, loud_part(raw, max_sec) if music else 0)
         except Exception as e:
             print(f"       agla try, {r.get('title')}: {e}")
             continue
@@ -149,15 +165,15 @@ def collect(query, folder, max_sec, tries):
 
 
 def read_list(path):
-    """sounds.txt: har line "naam" ya "naam | second"."""
+    """sounds.txt: har line "naam", "naam | second" ya "naam | second | music" (sirf asli gaana)."""
     items = []
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             for line in f:
                 line = line.split("#")[0].strip()
                 if line:
-                    q, _, sec = line.partition("|")
-                    items.append((q.strip(), float(sec) if sec.strip() else None))
+                    p = [x.strip() for x in line.split("|")] + ["", ""]
+                    items.append((p[0], float(p[1]) if p[1] else None, p[2] == "music"))
     return items
 
 
@@ -179,8 +195,8 @@ def main():
             credits = json.load(f)
 
     failed, doubt = [], []
-    items = [(q, None) for q in a.queries] or read_list("sounds.txt")
-    for q, sec in items:
+    items = [(q, None, False) for q in a.queries] or read_list("sounds.txt")
+    for q, sec, music in items:
         sec = sec or a.max_sec
         name = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_") or "sfx"
         out = os.path.join(a.out, name + ".wav")
@@ -195,12 +211,12 @@ def main():
         print(f"[khoj] {q}")
         with tempfile.TemporaryDirectory() as folder:
             try:
-                found = collect(q, folder, sec, a.tries)
+                found = collect(q, folder, sec, a.tries, music)
             except Exception as e:
                 print(f"       Openverse search nahi hua: {e}")
                 found = []
             best = max(found, key=lambda f: -99 if f[0] is None else f[0], default=None)
-            if best is None or (best[0] is not None and best[0] < OK_Z):
+            if not music and (best is None or (best[0] is not None and best[0] < OK_Z)):
                 made = os.path.join(folder, "made.wav")
                 if build(q, made, sec):
                     z = listen(made, q)

@@ -25,14 +25,15 @@ animal running through leaves | 3
 glass crack
 cat meow angry
 
-# Asli background music (Part 9)
-suspense horror music | 25
-dark cinematic tension | 25
-action trailer drums | 20
-comedy chase music | 20
-funny cartoon music | 20
-sneaky pizzicato music | 20
-emotional sad piano | 20
-cute happy ukulele | 20
-cinematic riser | 5
-cinematic braam hit | 4
+# Asli background music (sirf recorded, code wala nahi)
+suspense | 30 | music
+horror ambience | 30 | music
+tension loop | 25 | music
+epic drums | 20 | music
+cartoon music | 25 | music
+funny music | 25 | music
+chase music | 20 | music
+sneaky | 25 | music
+sad piano | 25 | music
+ukulele | 25 | music
+kids music | 20 | music
