@@ -338,5 +338,14 @@
     "foreign_landing_url": "https://freesound.org/people/Richard1052/sounds/585775",
     "source": "freesound",
     "earshot_z": 6.24
+  },
+  "eating_crunch": {
+    "title": "Eating cereal",
+    "creator": "Caitlin_100",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Caitlin_100/sounds/366970",
+    "source": "freesound",
+    "earshot_z": 5.77
   }
 }
