@@ -414,5 +414,59 @@
     "license_url": "https://github.com/Leonxlnx/earshot#licence",
     "source": "earshot",
     "earshot_z": 0.55
+  },
+  "low_drone": {
+    "title": "LOW DRONE 004.mp3",
+    "creator": "OleSouWester",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/OleSouWester/sounds/632168",
+    "source": "freesound",
+    "earshot_z": 3.22
+  },
+  "dark_ambience": {
+    "title": "ambience06.wav",
+    "creator": "yewbic",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/yewbic/sounds/66015",
+    "source": "freesound",
+    "earshot_z": 3.91
+  },
+  "deep_boom": {
+    "title": "Deep Boom",
+    "creator": "Za-Games",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Za-Games/sounds/539968",
+    "source": "freesound",
+    "earshot_z": 3.79
+  },
+  "sub_bass_hit": {
+    "title": "sub bass 4 secondsssss.wav",
+    "creator": "uzerx",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/uzerx/sounds/59540",
+    "source": "freesound",
+    "earshot_z": 5.37
+  },
+  "cinematic_impact": {
+    "title": "Cinematic Impact",
+    "creator": "Rizzard",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Rizzard/sounds/559387",
+    "source": "freesound",
+    "earshot_z": 2.83
+  },
+  "creepy_whisper": {
+    "title": "Four_Voices_Whispering_6_wEcho.wav",
+    "creator": "geoneo0",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/geoneo0/sounds/193818",
+    "source": "freesound",
+    "earshot_z": 7.41
   }
 }
