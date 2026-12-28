@@ -1,0 +1,82 @@
+{
+  "door_slam": {
+    "title": "Car Door Slam",
+    "creator": "mandymatz",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/mandymatz/sounds/424031",
+    "source": "freesound"
+  },
+  "car_horn": {
+    "title": "Car horn short.wav",
+    "creator": "spurioustransients",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/spurioustransients/sounds/534926",
+    "source": "freesound"
+  },
+  "cartoon_boing": {
+    "title": "Cartoon Boing.wav",
+    "creator": "reelworldstudio",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/reelworldstudio/sounds/161122",
+    "source": "freesound"
+  },
+  "whoosh": {
+    "title": "Swipe Whoosh",
+    "creator": "qubodup",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/qubodup/sounds/60007",
+    "source": "freesound"
+  },
+  "sneeze": {
+    "title": "Loud Sneeze",
+    "creator": "GentlemanWalrus",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/GentlemanWalrus/sounds/399660",
+    "source": "freesound"
+  },
+  "crowd_laugh": {
+    "title": "Crowd laugh.wav",
+    "creator": "deleted_user_2104797",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/deleted_user_2104797/sounds/324894",
+    "source": "freesound"
+  },
+  "plate_break": {
+    "title": "Plate Break 1.wav",
+    "creator": "jc.sg",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/jc.sg/sounds/565642",
+    "source": "freesound"
+  },
+  "footsteps_running": {
+    "title": "Footsteps; running; empty stairway; sneakers; distant.wav",
+    "creator": "TylerAM",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/TylerAM/sounds/389659",
+    "source": "freesound"
+  },
+  "whistle_blow": {
+    "title": "218318 splicesound referee-whistle-blow-gymnasium",
+    "creator": "SpliceSound",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=116753044",
+    "source": "wikimedia_audio"
+  },
+  "train_horn": {
+    "title": "Train Horn passenger - 2 Toots (Electric Multiple Unit).wav",
+    "creator": "JotrainG",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/JotrainG/sounds/647666",
+    "source": "freesound"
+  }
+}
