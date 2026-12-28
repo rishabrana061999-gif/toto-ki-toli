@@ -9,3 +9,6 @@ PAPA ya | BABY? # white,yellow
 MAA | AA GAYI! # white,red
 LIGHT | BAND KARO! # white,yellow
 PAPA | CHARGED! # white,yellow
+DO-DO | TENDUE?! # white,red
+GAADI MEIN | BHAAGO! # white,yellow
+TYRE | READY! # white,yellow

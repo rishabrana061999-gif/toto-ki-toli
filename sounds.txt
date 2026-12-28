@@ -42,3 +42,5 @@ ratchet wrench | 3
 light switch click | 1
 magic power up | 3
 cat purr | 5
+eating crunch | 3
+leopard growl | 4
