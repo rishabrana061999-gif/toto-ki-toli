@@ -24,3 +24,15 @@ air leak hiss | 3
 animal running through leaves | 3
 glass crack
 cat meow angry
+
+# Asli background music (Part 9)
+suspense horror music | 25
+dark cinematic tension | 25
+action trailer drums | 20
+comedy chase music | 20
+funny cartoon music | 20
+sneaky pizzicato music | 20
+emotional sad piano | 20
+cute happy ukulele | 20
+cinematic riser | 5
+cinematic braam hit | 4
