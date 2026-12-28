@@ -1,0 +1,25 @@
+# Har line ek sound: naam (English) | kitne second. Second na likho to 2.
+# Is file ko badalte hi GitHub khud naye sound le aata hai.
+door slam
+car horn
+cartoon boing
+whoosh
+sneeze
+crowd laugh
+plate break
+footsteps running
+whistle blow
+train horn
+
+# Part 9: Dadi vs Tendua
+leopard growl | 4
+tiger roar | 4
+woman scream | 4
+crickets at night | 8
+wind howling | 8
+heartbeat | 4
+car engine start | 4
+tire puncture air hiss | 3
+animal running through leaves | 3
+glass crack
+cat meow angry

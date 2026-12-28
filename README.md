@@ -2,20 +2,27 @@
 
 Toto Ki Toli (@totokitoli) ke videos ke liye asli sound effects.
 
+## Do tools milkar kaam karte hain
+
+- **Openverse** ([openverse.org](https://openverse.org)): asli recordings laata hai, sirf CC0 / Public Domain.
+- **Earshot** ([github.com/Leonxlnx/earshot](https://github.com/Leonxlnx/earshot), MIT): har recording ko sunkar number deta hai aur sabse sahi chunta hai. Asli recording na mile to khud sound banata hai.
+
+Volume barabar karne ka tareeka (-3 dB peak) [openverse-sfx](https://github.com/Varnan-Tech/opendirectory/tree/main/skills/openverse-sfx) skill (MIT) se liya hai.
+
 ## Naya sound kaise laayein
 
-1. Upar **Actions** tab kholo.
-2. **SFX download** chuno, phir **Run workflow** dabao.
-3. Sound ke naam English mein likho, comma lagakar. Jaise: `pressure cooker whistle, car horn, dog bark`
-4. 1-2 minute baad clips `sfx/` folder mein aa jayengi.
+**Aasan tareeka:** `sounds.txt` mein naya naam likho aur save (Commit) karo. Baaki apne aap ho jayega.
 
-Khaali chhodoge to default list aayegi (door slam, car horn, boing, sneeze, whistle, train horn...).
-Jo sound pehle se `sfx/` mein hai woh dobara download nahi hota. Badalna ho to pehle woh file delete karo.
+**Ya:** **Actions** → **SFX download** → **Run workflow**, sound ke naam English mein comma lagakar likho.
+Jaise: `pressure cooker whistle, car horn, dog bark`
 
-## Sound kahan se aate hain
+5-10 minute baad clips `sfx/` folder mein aa jayengi. Purani clip badalni ho to "Purani clip bhi badlo" par tick karo.
 
-[Openverse](https://openverse.org) se, sirf CC0 / Public Domain. Har clip ka source `sfx/credits.json` mein hai.
-Video mein lagane se pehle har clip ek baar sun lena.
+## Number ka matlab
+
+`sfx/credits.json` mein har clip ka source aur `earshot_z` hai:
+**3 se upar** = pakka sahi, **2 se 3** = theek, **2 se kam** = galat ho sakti hai, sunkar dekho.
+Yeh machine ki raay hai. Video mein lagane se pehle clip ek baar khud sun lena.
 
 ## Apne computer par
 

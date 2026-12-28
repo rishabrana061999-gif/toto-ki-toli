@@ -4,16 +4,20 @@ on:
   workflow_dispatch:
     inputs:
       sounds:
-        description: "Kaunse sound chahiye (English, comma lagakar). Khaali = default list"
+        description: "Kaunse sound chahiye (English, comma lagakar). Khaali = sounds.txt ki list"
         required: false
         default: ""
       max_sec:
         description: "Clip kitne second ka ho"
         required: false
         default: "2.0"
+      redo:
+        description: "Purani clip bhi badlo"
+        type: boolean
+        default: false
   push:
     branches: [main]
-    paths: ["fetch_sfx.py"]
+    paths: ["fetch_sfx.py", "sounds.txt", ".github/workflows/sfx.yml"]
 
 permissions:
   contents: write
@@ -24,15 +28,34 @@ concurrency:
 jobs:
   sfx:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
+    env:
+      EARSHOT_HOME: /home/runner/earshot-home
+      # Jaancha hua version. Naya version lagane se pehle code dekh lena.
+      EARSHOT_SHA: 613c86743cc912c1dbbbf7a8c54ac472184b5b05
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: ffmpeg install
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Openverse se SFX lao
+      - name: Earshot ke models yaad rakho
+        uses: actions/cache@v4
+        with:
+          path: /home/runner/earshot-home
+          key: earshot-models-613c867
+      - name: Earshot install (sound parakhne wala)
+        continue-on-error: true
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "earshot[listen] @ git+https://github.com/Leonxlnx/earshot@$EARSHOT_SHA"
+          earshot doctor --fetch
+      - name: Openverse se SFX lao aur parkho
         env:
           SOUNDS: ${{ inputs.sounds }}
           MAX_SEC: ${{ inputs.max_sec || '2.0' }}
+          REDO: ${{ inputs.redo }}
         run: |
           args=()
           IFS=',' read -ra parts <<< "$SOUNDS"
@@ -40,7 +63,9 @@ jobs:
             p="$(echo "$p" | tr -s '[:space:]' ' ' | sed 's/^ //; s/ $//')"
             if [ -n "$p" ]; then args+=("$p"); fi
           done
-          python3 fetch_sfx.py --max-sec "$MAX_SEC" -- "${args[@]}"
+          opts=(--max-sec "$MAX_SEC")
+          if [ "$REDO" = "true" ]; then opts+=(--redo); fi
+          python3 fetch_sfx.py "${opts[@]}" -- "${args[@]}"
       - name: Repo me save karo
         if: ${{ !cancelled() }}
         run: |
