@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Blender se chamakta 3D title (paardarshi background), video ke upar lagane ke liye.
 
-  python title3d.py "DADI KI" "CHEEKH!" --out title.mov
+  python title3d.py "DADI KI" "CHEEKH!" --out title.webm
   python title3d.py "PART 9" --still title.png
 
 Chahiye: Python 3.13, `pip install bpy==5.3.1`, ffmpeg. GPU ki zaroorat nahi.
@@ -83,7 +83,7 @@ def main():
     p.add_argument("--samples", type=int, default=10)
     p.add_argument("--scale", type=int, default=60, help="render size percent; kam = tez")
     p.add_argument("--font", default=os.path.join(HERE, "Baloo2-ExtraBold.ttf"))
-    p.add_argument("--out", default="title.mov")
+    p.add_argument("--out", default="title.webm")
     p.add_argument("--still", help="video ki jagah ek PNG")
     a = p.parse_args()
     lines = [s.strip()[:24] for s in a.lines if s.strip()][:3]
@@ -133,7 +133,8 @@ def main():
         r.filepath = os.path.join(d, "f_")
         bpy.ops.render.render(animation=True)
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-framerate", str(FPS), "-start_number", "1",
-                        "-i", os.path.join(d, "f_%04d.png"), "-vf", f"scale=1080:{H}:flags=lanczos", "-c:v", "qtrle", a.out], check=True)
+                        "-i", os.path.join(d, "f_%04d.png"), "-vf", f"scale=1080:{H}:flags=lanczos", "-c:v", "libvpx-vp9",
+                        "-pix_fmt", "yuva420p", "-crf", "18", "-b:v", "0", a.out], check=True)
     print("ban gaya:", a.out)
 
 

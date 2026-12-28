@@ -47,7 +47,7 @@ jobs:
           COLORS: ${{ inputs.colors }}
         run: |
           name="$(printf '%s_%s_%s' "$L1" "$L2" "$L3" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '_' | sed 's/^_//; s/_$//' | cut -c1-50)"
-          python blender/title3d.py --colors "$COLORS" --out "titles/${name:-title}.mov" -- "$L1" "$L2" "$L3"
+          python blender/title3d.py --colors "$COLORS" --out "titles/${name:-title}.webm" -- "$L1" "$L2" "$L3"
       - name: Repo me save karo
         run: |
           git config user.name "github-actions[bot]"
