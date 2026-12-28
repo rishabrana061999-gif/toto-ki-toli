@@ -284,5 +284,59 @@
     "foreign_landing_url": "https://freesound.org/people/buzbe20/sounds/389758",
     "source": "freesound",
     "earshot_z": 5.73
+  },
+  "kids_music": {
+    "title": "Children’s Music & Rhymes with Lyrics for Kids",
+    "creator": "club_baby",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/club_baby/sounds/653816",
+    "source": "freesound",
+    "earshot_z": 2.72
+  },
+  "kitten_meow": {
+    "title": "Kitten Meowing.wav",
+    "creator": "lolamadeus",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/lolamadeus/sounds/196251",
+    "source": "freesound",
+    "earshot_z": 7.01
+  },
+  "ratchet_wrench": {
+    "title": "Ratchet Wrench Avg Speed Multiple",
+    "creator": "Rudmer_Rotteveel",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/591524",
+    "source": "freesound",
+    "earshot_z": 6.14
+  },
+  "light_switch_click": {
+    "title": "130111 light switches, clicks, dimmer slides, hotel London ON",
+    "creator": "TRP",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/TRP/sounds/713997",
+    "source": "freesound",
+    "earshot_z": 3.98
+  },
+  "magic_power_up": {
+    "title": "Powerup_05.wav",
+    "creator": "MATRIXXX_",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/MATRIXXX_/sounds/523651",
+    "source": "freesound",
+    "earshot_z": 5.54
+  },
+  "cat_purr": {
+    "title": "Cat purr",
+    "creator": "Richard1052",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Richard1052/sounds/585775",
+    "source": "freesound",
+    "earshot_z": 6.24
   }
 }
