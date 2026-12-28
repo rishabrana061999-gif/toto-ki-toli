@@ -194,5 +194,95 @@
     "foreign_landing_url": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/682817",
     "source": "freesound",
     "earshot_z": 6.12
+  },
+  "suspense": {
+    "title": "{Suspense Hip-Hop Loop} PaynesBeats",
+    "creator": "PaynesBeats",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/PaynesBeats/sounds/249730",
+    "source": "freesound",
+    "earshot_z": 1.92
+  },
+  "horror_ambience": {
+    "title": "The Horror Ambience in Bell.ogg",
+    "creator": "fiezewarthog",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/fiezewarthog/sounds/504912",
+    "source": "freesound",
+    "earshot_z": 3.84
+  },
+  "tension_loop": {
+    "title": "tention-mounts-ticking-clock-loop-dread.ogg",
+    "creator": "Gerent",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Gerent/sounds/558256",
+    "source": "freesound",
+    "earshot_z": 3.67
+  },
+  "epic_drums": {
+    "title": "Taiko Drums - Mastered WITH Stereo Imaging.wav",
+    "creator": "WelvynZPorterSamples",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/WelvynZPorterSamples/sounds/621290",
+    "source": "freesound",
+    "earshot_z": 4.66
+  },
+  "cartoon_music": {
+    "title": "Numskull",
+    "creator": "Beetlemuse",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Beetlemuse/sounds/650939",
+    "source": "freesound",
+    "earshot_z": 4.54
+  },
+  "funny_music": {
+    "title": "Flowers Flowers (goofy song)",
+    "creator": "scotcampbell",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/scotcampbell/sounds/263772",
+    "source": "freesound",
+    "earshot_z": 4.12
+  },
+  "chase_music": {
+    "title": "Chiptune Heist Music",
+    "creator": "Bertsz",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Bertsz/sounds/545454",
+    "source": "freesound",
+    "earshot_z": 2.87
+  },
+  "sneaky": {
+    "title": "Short Pizzicato Song",
+    "creator": "DanJFilms",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/DanJFilms/sounds/529008",
+    "source": "freesound",
+    "earshot_z": 2.22
+  },
+  "sad_piano": {
+    "title": "Sad Piano Chord Progression",
+    "creator": "michael_grinnell",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/michael_grinnell/sounds/530977",
+    "source": "freesound",
+    "earshot_z": 3.69
+  },
+  "ukulele": {
+    "title": "ukulele jingle.wav",
+    "creator": "buzbe20",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/buzbe20/sounds/389758",
+    "source": "freesound",
+    "earshot_z": 5.73
   }
 }
