@@ -1,0 +1,8 @@
+# Har line ek 3D title. Line todne ke liye | lagao. Aakhir mein "# white,red" jaise rang likh sakte ho.
+# Is file ko badalte hi GitHub Blender se naye title bana deta hai.
+PART 9 | DADI vs | TENDUA!
+DADI KI | CHEEKH!
+TENDUA | KISSE DARA?! # white,red
+LADDOO | KAHAN HAIN?! # yellow,red
+LADDOO | CHOR! # yellow,red
+PAPA ya | BABY? # white,yellow

@@ -26,7 +26,7 @@ Yeh machine ki raay hai. Video mein lagane se pehle clip ek baar khud sun lena.
 
 ## 3D title (Blender)
 
-**Actions** → **3D title (Blender)** → **Run workflow**, phir line likho. Kuch minute mein `titles/` folder mein paardarshi background wali `.webm` aa jayegi, jo video ke upar lagti hai.
+`titles.txt` mein title likho aur Commit karo. Ya **Actions** → **3D title (Blender)** → **Run workflow**. Kuch minute mein `titles/` folder mein paardarshi background wali `.webm` aa jayegi, jo video ke upar lagti hai.
 
 [Blender](https://www.blender.org) free hai aur usse bane video kamai ke liye bhi laga sakte hain. Font: Baloo 2 (SIL Open Font License).
 

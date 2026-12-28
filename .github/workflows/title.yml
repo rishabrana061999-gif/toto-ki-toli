@@ -4,8 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       line1:
-        description: "Pehli line (English akshar), jaise DADI KI"
-        required: true
+        description: "Pehli line (English akshar), jaise DADI KI. Khaali = titles.txt ki list"
+        required: false
+        default: ""
       line2:
         description: "Doosri line, jaise CHEEKH!"
         required: false
@@ -19,6 +20,10 @@ on:
         required: false
         default: "white,yellow,red"
 
+  push:
+    branches: [main]
+    paths: ["titles.txt", "blender/**", ".github/workflows/title.yml"]
+
 permissions:
   contents: write
 
@@ -28,7 +33,7 @@ concurrency:
 jobs:
   title:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,9 +51,11 @@ jobs:
           L3: ${{ inputs.line3 }}
           COLORS: ${{ inputs.colors }}
         run: |
+          if [ -z "$L1" ]; then python blender/titles.py; exit; fi
           name="$(printf '%s_%s_%s' "$L1" "$L2" "$L3" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '_' | sed 's/^_//; s/_$//' | cut -c1-50)"
           python blender/title3d.py --colors "$COLORS" --out "titles/${name:-title}.webm" -- "$L1" "$L2" "$L3"
       - name: Repo me save karo
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
