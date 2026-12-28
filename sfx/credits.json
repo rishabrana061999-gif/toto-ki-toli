@@ -347,5 +347,72 @@
     "foreign_landing_url": "https://freesound.org/people/Caitlin_100/sounds/366970",
     "source": "freesound",
     "earshot_z": 5.77
+  },
+  "door_creak": {
+    "title": "Spooky Door Creak A.wav",
+    "creator": "lmbubec",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/lmbubec/sounds/119791",
+    "source": "freesound",
+    "earshot_z": 5.9
+  },
+  "reception_bell": {
+    "title": "Restaurant Bell.mp3",
+    "creator": "Diego25",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Diego25/sounds/394625",
+    "source": "freesound",
+    "earshot_z": 3.91
+  },
+  "clock_ticking": {
+    "title": "Clock Ticking",
+    "creator": "unfa",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/unfa/sounds/154906",
+    "source": "freesound",
+    "earshot_z": 5.53
+  },
+  "footsteps_wood": {
+    "title": "Earshot: footsteps wood",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 5.06
+  },
+  "floor_creak": {
+    "title": "Earshot: floor creak",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 2.22
+  },
+  "thunder": {
+    "title": "Earshot: thunder",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 4.35
+  },
+  "knocking_door": {
+    "title": "Earshot: knocking door",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 4.1
+  },
+  "horror_sting": {
+    "title": "Earshot: horror sting",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 0.55
   }
 }
