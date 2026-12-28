@@ -5,7 +5,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/mandymatz/sounds/424031",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 3.3
   },
   "car_horn": {
     "title": "Car horn short.wav",
@@ -13,7 +14,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/spurioustransients/sounds/534926",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 2.66
   },
   "cartoon_boing": {
     "title": "Cartoon Boing.wav",
@@ -21,7 +23,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/reelworldstudio/sounds/161122",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 6.61
   },
   "whoosh": {
     "title": "Swipe Whoosh",
@@ -29,7 +32,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/qubodup/sounds/60007",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 4.19
   },
   "sneeze": {
     "title": "Loud Sneeze",
@@ -37,7 +41,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/GentlemanWalrus/sounds/399660",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 5.76
   },
   "crowd_laugh": {
     "title": "Crowd laugh.wav",
@@ -45,7 +50,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/deleted_user_2104797/sounds/324894",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 5.47
   },
   "plate_break": {
     "title": "Plate Break 1.wav",
@@ -53,7 +59,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/jc.sg/sounds/565642",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 6.97
   },
   "footsteps_running": {
     "title": "Footsteps; running; empty stairway; sneakers; distant.wav",
@@ -61,7 +68,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/TylerAM/sounds/389659",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 1.89
   },
   "whistle_blow": {
     "title": "218318 splicesound referee-whistle-blow-gymnasium",
@@ -69,7 +77,8 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
     "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=116753044",
-    "source": "wikimedia_audio"
+    "source": "wikimedia_audio",
+    "earshot_z": 5.96
   },
   "train_horn": {
     "title": "Train Horn passenger - 2 Toots (Electric Multiple Unit).wav",
@@ -77,6 +86,86 @@
     "license": "cc0",
     "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "foreign_landing_url": "https://freesound.org/people/JotrainG/sounds/647666",
-    "source": "freesound"
+    "source": "freesound",
+    "earshot_z": 5.22
+  },
+  "tiger_roar": {
+    "title": "Tiger Roar",
+    "creator": "lauramellis",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/lauramellis/sounds/263115",
+    "source": "freesound",
+    "earshot_z": 6.57
+  },
+  "woman_scream": {
+    "title": "WOMAN SCREAM",
+    "creator": "queen_westeros",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/queen_westeros/sounds/222545",
+    "source": "freesound",
+    "earshot_z": 6.46
+  },
+  "crickets_at_night": {
+    "title": "crickets residential night suburbs6 short.flac",
+    "creator": "kyles",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/kyles/sounds/451566",
+    "source": "freesound",
+    "earshot_z": 4.26
+  },
+  "wind_howling": {
+    "title": "ATM INT Wind Howl Cold Winter 09 (stereo).wav",
+    "creator": "Takkyi",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Takkyi/sounds/546871",
+    "source": "freesound",
+    "earshot_z": 3.54
+  },
+  "heartbeat": {
+    "title": "Simple heartbeat",
+    "creator": "Bpianoholic",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Bpianoholic/sounds/493132",
+    "source": "freesound",
+    "earshot_z": 5.06
+  },
+  "car_engine_start": {
+    "title": "Car Engine Starting",
+    "creator": "Grasopt",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Grasopt/sounds/479351",
+    "source": "freesound",
+    "earshot_z": 6.68
+  },
+  "animal_running_through_leaves": {
+    "title": "Earshot: animal running through leaves",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 3.74
+  },
+  "glass_crack": {
+    "title": "glass-shattering_01.ogg",
+    "creator": "C_Rogers",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/C_Rogers/sounds/203375",
+    "source": "freesound",
+    "earshot_z": 6.13
+  },
+  "cat_meow_angry": {
+    "title": "Earshot: cat meow angry",
+    "creator": "Earshot (code se bana)",
+    "license": "earshot output, free to use",
+    "license_url": "https://github.com/Leonxlnx/earshot#licence",
+    "source": "earshot",
+    "earshot_z": 6.9
   }
 }
