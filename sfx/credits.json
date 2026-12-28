@@ -167,5 +167,32 @@
     "license_url": "https://github.com/Leonxlnx/earshot#licence",
     "source": "earshot",
     "earshot_z": 6.9
+  },
+  "running_footsteps": {
+    "title": "Running Footsteps on Wood Stairs",
+    "creator": "sillygrizzlies",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/sillygrizzlies/sounds/635059",
+    "source": "freesound",
+    "earshot_z": 3.09
+  },
+  "big_cat_growl": {
+    "title": "elaine-growl.wav",
+    "creator": "Miselaineous",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Miselaineous/sounds/63668",
+    "source": "freesound",
+    "earshot_z": 5.18
+  },
+  "air_leak_hiss": {
+    "title": "Gas Leak 3.wav",
+    "creator": "Geoff-Bremner-Audio",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://freesound.org/people/Geoff-Bremner-Audio/sounds/682817",
+    "source": "freesound",
+    "earshot_z": 6.12
   }
 }
