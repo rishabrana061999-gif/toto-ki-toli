@@ -6,3 +6,6 @@ TENDUA | KISSE DARA?! # white,red
 LADDOO | KAHAN HAIN?! # yellow,red
 LADDOO | CHOR! # yellow,red
 PAPA ya | BABY? # white,yellow
+MAA | AA GAYI! # white,red
+LIGHT | BAND KARO! # white,yellow
+PAPA | CHARGED! # white,yellow

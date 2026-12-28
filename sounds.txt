@@ -37,3 +37,8 @@ sneaky | 25 | music
 sad piano | 25 | music
 ukulele | 25 | music
 kids music | 20 | music
+kitten meow | 3
+ratchet wrench | 3
+light switch click | 1
+magic power up | 3
+cat purr | 5
