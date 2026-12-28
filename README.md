@@ -24,6 +24,12 @@ Jaise: `pressure cooker whistle, car horn, dog bark`
 **3 se upar** = pakka sahi, **2 se 3** = theek, **2 se kam** = galat ho sakti hai, sunkar dekho.
 Yeh machine ki raay hai. Video mein lagane se pehle clip ek baar khud sun lena.
 
+## 3D title (Blender)
+
+**Actions** → **3D title (Blender)** → **Run workflow**, phir line likho. Kuch minute mein `titles/` folder mein paardarshi background wali `.mov` aa jayegi, jo video ke upar lagti hai.
+
+[Blender](https://www.blender.org) free hai aur usse bane video kamai ke liye bhi laga sakte hain. Font: Baloo 2 (SIL Open Font License).
+
 ## Apne computer par
 
 Python 3.8+ aur ffmpeg chahiye: `python fetch_sfx.py "door slam" "car horn"`

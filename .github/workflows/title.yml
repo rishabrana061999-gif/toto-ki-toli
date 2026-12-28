@@ -1,0 +1,59 @@
+name: 3D title (Blender)
+
+on:
+  workflow_dispatch:
+    inputs:
+      line1:
+        description: "Pehli line (English akshar), jaise DADI KI"
+        required: true
+      line2:
+        description: "Doosri line, jaise CHEEKH!"
+        required: false
+        default: ""
+      line3:
+        description: "Teesri line"
+        required: false
+        default: ""
+      colors:
+        description: "Rang: white, yellow, red, blue"
+        required: false
+        default: "white,yellow,red"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: title
+
+jobs:
+  title:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Blender aur ffmpeg install
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
+          pip install -q bpy==5.3.1
+      - name: Title banao
+        env:
+          L1: ${{ inputs.line1 }}
+          L2: ${{ inputs.line2 }}
+          L3: ${{ inputs.line3 }}
+          COLORS: ${{ inputs.colors }}
+        run: |
+          name="$(printf '%s_%s_%s' "$L1" "$L2" "$L3" | tr '[:upper:]' '[:lower:]' | tr -cs 'a-z0-9' '_' | sed 's/^_//; s/_$//' | cut -c1-50)"
+          python blender/title3d.py --colors "$COLORS" --out "titles/${name:-title}.mov" -- "$L1" "$L2" "$L3"
+      - name: Repo me save karo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add titles
+          git diff --cached --quiet && exit 0
+          git commit -m "3D title"
+          git pull --rebase origin main
+          git push origin HEAD:main
