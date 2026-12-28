@@ -63,3 +63,8 @@ deep boom | 5
 sub bass hit | 4
 cinematic impact | 4
 creepy whisper | 5
+dhol | 10
+dholak | 10
+tabla loop | 10
+bhangra | 12 | music
+indian drums | 10
