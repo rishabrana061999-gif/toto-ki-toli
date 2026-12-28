@@ -44,3 +44,4 @@ magic power up | 3
 cat purr | 5
 eating crunch | 3
 leopard growl | 4
+dhol beat | 10 | music

@@ -12,3 +12,4 @@ PAPA | CHARGED! # white,yellow
 DO-DO | TENDUE?! # white,red
 GAADI MEIN | BHAAGO! # white,yellow
 TYRE | READY! # white,yellow
+TOTO | KI TOLI! # yellow,red
